@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Engine and tournament output
+logs/
+*.glog
+*.plog
+tournament_cache.json
+tournament_cache.json.tmp
+tournament_results*.json
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
